@@ -1,2 +1,3 @@
 .stacker/
 .env.zitadel
+stacker.yml.*

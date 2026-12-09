@@ -1,72 +1,8 @@
 name: hello
-version: 0.1.1
-organization: null
-project:
-  identity: null
 app:
-  type: node
-  path: .
-  dockerfile: null
-  image: trydirect/hello:0.1.0
-  build: null
-  ports: []
-  volumes: []
-  environment: {}
-  command: null
-  healthcheck: null
-  cap_add: []
-  cap_drop: []
-  privileged: false
-  platform: null
-  devices: []
-  depends_on: []
-  shm_size: null
-  user: null
-services: []
-proxy:
-  type: none
-  auto_detect: false
-  domains: []
-  config: null
-deploy:
-  target: cloud
-  environment: null
-  compose_file: null
-  targets: {}
-  cloud:
-    provider: hetzner
-    orchestrator: remote
-    region: nbg1
-    size: cpx22
-    install_image: null
-    remote_payload_file: null
-    ssh_key: ~/.ssh/id_rsa
-    key: htz-10
-    server: hello-055f
-    public_ports: []
-  server: null
-  registry: null
-  default_target: null
-install:
-  inputs: {}
-environments: {}
-ai:
-  enabled: false
-  provider: openai
-  model: null
-  api_key: null
-  endpoint: null
-  timeout: 0
-  tasks: []
-monitoring:
-  status_panel: true
-  healthcheck: null
-  metrics: null
-hooks:
-  pre_build: null
-  post_deploy: null
-  on_failure: null
-env_file: null
-env: {}
-config_contract:
-  services: {}
+  type: custom
+  dockerfile: Dockerfile
+  ports:
+    - "3000"
+  volumes:
+    - /var/run/docker.sock:/var/run/docker.sock

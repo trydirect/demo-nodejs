@@ -1,8 +1,14 @@
 name: hello
+version: 0.1.1
+organization: null
+project:
+  identity: null
 app:
-  type: custom
-  dockerfile: Dockerfile
-  ports:
-    - "3000"
-  volumes:
-    - /var/run/docker.sock:/var/run/docker.sock
+  type: node
+  path: .
+  dockerfile: null
+  image: trydirect/hello:0.1.0
+  build: null
+  ports: []
+  volumes: []
+  environment: {}

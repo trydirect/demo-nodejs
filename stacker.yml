@@ -7,7 +7,7 @@ app:
   type: node
   path: .
   dockerfile: null
-  image: trydirect/hello:0.1.0
+  image: null
   build: null
   ports: []
   volumes: []
